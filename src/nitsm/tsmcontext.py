@@ -13,9 +13,9 @@ import win32com.client
 __all__ = ["SemiconductorModuleContext"]
 
 if typing.TYPE_CHECKING:
-    import nidigital
-    import nidcpower
     import nidaqmx
+    import nidcpower
+    import nidigital
     import nidmm
     import nifgen
     import niscope

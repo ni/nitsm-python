@@ -3,8 +3,8 @@
 import functools
 import inspect
 
-from .enums import Capability, InstrumentTypeIdConstants
-from .tsmcontext import SemiconductorModuleContext
+from nitsm.enums import Capability, InstrumentTypeIdConstants
+from nitsm.tsmcontext import SemiconductorModuleContext
 
 __all__ = ["SemiconductorModuleContext", "Capability", "InstrumentTypeIdConstants", "code_module"]
 
