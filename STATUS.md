@@ -104,7 +104,7 @@
 | Site and Global Data | SetGlobalData                                 | set\_global\_data                                  | test_site_and_global |
 | Site and Global Data | SetSiteData                                   | set\_site\_data                                    | test_site_and_global |
 | Site and Global Data | SiteDataExists                                | site\_data\_exists                                 | test_site_and_global |
-| Advanced             | GetSemiconductorModuleContextWithSites        |                                                    |                      |
+| Advanced             | GetSemiconductorModuleContextWithSites        | get_semiconductor_module_context_with_sites                                                   | test_get_semiconductor_module_with_sites                     |
 | Advanced             | GetSiteSemiconductorModuleContext             |                                                    |                      |
 | Misc                 | FilterPinsByInstrumentType                    | filter\_pins\_by\_instrument\_type                 | unit test suffices   |
 | Misc                 | GetPins                                       | get\_pin\_names                                    | unit test suffices   |
